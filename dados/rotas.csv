@@ -1,0 +1,18 @@
+origem,destino,peso,via
+Terminal Norte,Centro,10,Linha 100
+Centro,Terminal Norte,10,Linha 100
+Centro,Hospital,5,Linha 200
+Hospital,Universidade,7,Linha 200
+Universidade,Hospital,7,Linha 200
+Centro,Mercado,4,Linha 300
+Mercado,Shopping,6,Linha 300
+Shopping,Universidade,8,Linha 300
+Universidade,Biblioteca,3,Linha 400
+Biblioteca,Parque,4,Linha 400
+Parque,Estação Sul,9,Linha 500
+Estação Sul,Centro,12,Linha 500
+Terminal Norte,Escola,6,Linha 600
+Escola,Parque,15,Linha 600
+Aeroporto,Centro,25,Linha 700
+Vila Alta,Bairro Novo,5,Linha 900
+Bairro Novo,Vila Alta,5,Linha 900

@@ -64,7 +64,6 @@ class Grafo:
         return g
 
     def trechos_do_caminho(self, caminho):
-
         trechos = []
         for a, b in zip(caminho, caminho[1:]):
             candidatas = [(p, v) for d, p, v in self.adj[a] if d == b]
